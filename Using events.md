@@ -27,4 +27,13 @@ TODO
 | ServerPlayerTickCallback     | Runs every tick on a ServerPlayerEntity                  | Both   |
 | WorldTickCallback            | Runs every tick on a World                               | Both   |
 
-**Inter
+**Interaction events**
+|              Name             |                      Description                     |  Side  |
+|:-----------------------------:|:----------------------------------------------------:|:------:|
+| ClientPickBlockApplyCallback  | Runs before a block is picked                        | Client |
+| ClientPickBlockCallback       | Runs when a container is picked. This is deprecated. | Client |
+| ClientPickBlockGatherCallback | Runs after a block is picked                         | Client |
+| AttackBlockCallback           | Runs when a block is attacked by a player            | Both   |
+| AttackEntityCallback          | Runs when an entity is attacked by a player          | Both   |
+| UseBlockCallback              | Runs when a block is used by a player                | Both   |
+| UseEntityCallback             | Runs when an entity is used by a player              | Both   |
