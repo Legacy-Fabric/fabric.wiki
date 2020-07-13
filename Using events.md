@@ -2,8 +2,8 @@ Events allow you to run code when a certain action is performed. Legacy Fabric a
 
 ### Currently provided events:-
 **Lifecycle events**
-| Name                         | Description                                              | Side   |
-|------------------------------|----------------------------------------------------------|--------|
+|             Name             |                        Description                       |  Side  |
+|:----------------------------:|:--------------------------------------------------------:|:------:|
 | ClientTickCallback           | Runs every tick on the client                            | Client |
 | ClientStopCallback           | Runs when the client stops                               | Client |
 | ClientStartCallback          | Runs a while after the client starts                     | Client |
