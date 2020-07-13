@@ -1,6 +1,9 @@
 Events allow you to run code when a certain action is performed. Legacy Fabric api provides some commonly used events to save modders from the trouble of creating another mixin.
 
-### Currently provided events:-
+### How to use events in your mod
+TODO
+
+### Currently provided events
 **Lifecycle events**
 |             Name             |                        Description                       |  Side  |
 |:----------------------------:|:--------------------------------------------------------:|:------:|
@@ -23,3 +26,5 @@ Events allow you to run code when a certain action is performed. Legacy Fabric a
 | LightningStruckCallback      | Runs when lightning strikes in the world                 | Both   |
 | ServerPlayerTickCallback     | Runs every tick on a ServerPlayerEntity                  | Both   |
 | WorldTickCallback            | Runs every tick on a World                               | Both   |
+
+**Inter
