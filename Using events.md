@@ -1,9 +1,27 @@
 Events allow you to run code when a certain action is performed. Legacy Fabric api provides some commonly used events to save modders from the trouble of creating another mixin.
 
-### How to use events in your mod
-TODO
+## How to use events in your mod
+### Step 1 - Choosing the appropriate initializer
+Most events run on both sides, but some only run on the client and one only runs on the server. It is crucial to note that events should be registered in the appropriate initializer, otherwise you may have issues with running the mod on a server or client. Most events should be registered in your `ModInitializer` implementation. Client side events should be registered in your `ClientModInitializer` implementation. Dedicated Server events should be registered in your `DedicatedServerModInitializer` implementation.
 
-### Currently provided events
+### Step 2 - Registering the event
+Registering an event should be done in the following way:-
+```java
+public class Init implements ModInitializer{
+  @Override
+  public void initialize(){
+    [...]
+    RegistryItemAddedCallback.EVENT.register((identifier, item) -> {
+      // Code here runs when the event is invoked
+      System.out.println("Invoked!");
+    });
+  }
+}
+```
+This particular event runs every time a modded item is registered.  
+All events follow the same syntax, but some may have a different number of parameters in the lambda expression.
+
+## List of all available events
 **Lifecycle events**
 |             Name             |                        Description                       |  Side  |
 |:----------------------------:|:--------------------------------------------------------:|:------:|
