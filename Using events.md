@@ -1,4 +1,4 @@
-Events allow you to run code when a certain action is performed. Legacy Fabric api provides some commonly used events to save mods from the trouble of creating another mixin.
+Events allow you to run code when a certain action is performed. Legacy Fabric api provides some commonly used events to save modders from the trouble of creating another mixin.
 
 ### Currently provided events:-
 **Lifecycle events**
@@ -9,7 +9,7 @@ Events allow you to run code when a certain action is performed. Legacy Fabric a
 | ClientStartCallback          | Runs a while after the client starts                     | Client |
 | GameOptionsSavedCallback     | Runs every time the game options are saved to the file   | Client |
 | ItemTooltipCallback          | Runs every time a tooltip is built                       | Client |
-| LanServerPublishedCallback   | Runs every time an integrated server is opened to lan    | Client |
+| LanServerPublishedCallback   | Runs every time an integrated server is opened to Lan    | Client |
 | OutOfMemoryCallback          | Runs when the client catches an OutOfMemoryError         | Client |
 | ServerTickCallback           | Runs every tick on the server                            | Both   |
 | ServerStopCallback           | Runs a while before the server stops                     | Both   |
