@@ -6,7 +6,8 @@
 [[Registering blocks and items]]  
 [[Registering custom fuels]]  
 
-### Other
+### Advanced
 [[Custom itemgroups]]  
 [[Custom commands]]  
-[[Custom packets ]]
+[[Custom packets]]
+[[Custom keybindings]]
