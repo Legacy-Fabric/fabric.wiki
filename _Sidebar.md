@@ -1,13 +1,14 @@
+## Pages
 ### Events
 [[Using events]]  
-[[Creating custom events]]  
 
-### Registry
+### Blocks and Items
 [[Registering blocks and items]]  
-[[Registering custom fuels]]  
+[[Registering custom fuels]]
+[[Adding Custom itemgroups]]  
 
-### Advanced
-[[Custom itemgroups]]  
+### Advanced  
 [[Custom commands]]  
 [[Custom packets]]
 [[Custom keybindings]]
+[[Creating custom events]]  
