@@ -59,6 +59,6 @@ TODO
 
 
 **Other events**
-|               Name              |                                  Description                                 | Module      | Side |
-|:-------------------------------:|:----------------------------------------------------------------------------:|-------------|:----:|
-| FabricCommandRegisteredCallback | Runs when a custom command is registered through the fabric command registry | Commands v0 | Both |
+|               Name              |                Description               | Module      | Side |
+|:-------------------------------:|:----------------------------------------:|-------------|:----:|
+| FabricCommandRegisteredCallback | Runs when a custom command is registered | Commands v0 | Both |
