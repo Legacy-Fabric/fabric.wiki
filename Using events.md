@@ -27,6 +27,8 @@ TODO
 | ServerPlayerTickCallback     | Runs every tick on a ServerPlayerEntity                  | Both   |
 | WorldTickCallback            | Runs every tick on a World                               | Both   |
 
+
+
 **Interaction events**
 |              Name             |                      Description                     |  Side  |
 |:-----------------------------:|:----------------------------------------------------:|:------:|
@@ -37,3 +39,26 @@ TODO
 | AttackEntityCallback          | Runs when an entity is attacked by a player          | Both   |
 | UseBlockCallback              | Runs when a block is used by a player                | Both   |
 | UseEntityCallback             | Runs when an entity is used by a player              | Both   |
+
+
+
+**Registry events**
+|            Name            |                       Description                      | Side |
+|:--------------------------:|:------------------------------------------------------:|:----:|
+| RegistryBlockAddedCallback | Runs when a block is registered by the fabric registry | Both |
+| RegistryItemAddedCallback  | Runs when an item is registered by the fabric registry | Both |
+
+
+
+**Networking events**
+|          Name         |                   Description                   | Side |
+|:---------------------:|:-----------------------------------------------:|:----:|
+| C2SPacketTypeCallback | Runs when a custom packet is sent by the client | Both |
+| S2CPacketTypeCallback | Runs when a custom packet is sent by the server | Both |
+
+
+
+**Other events**
+|               Name              |                                  Description                                 | Module      | Side |
+|:-------------------------------:|:----------------------------------------------------------------------------:|-------------|:----:|
+| FabricCommandRegisteredCallback | Runs when a custom command is registered through the fabric command registry | Commands v0 | Both |
