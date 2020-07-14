@@ -9,7 +9,7 @@
 [[Adding Custom itemgroups]]  
 
 ### Advanced  
-[[Registering Custom commands]]  
 [[Creating Custom packets]]  
-[[Registering Custom keybindings]]  
 [[Creating custom events]]  
+[[Registering Custom keybindings]]  
+[[Registering Custom commands]]  
