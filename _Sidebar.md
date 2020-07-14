@@ -6,7 +6,7 @@
 ### Blocks and Items
 [[Registering blocks and items]]  
 [[Registering custom fuels]]  
-[[Adding Custom itemgroups]]  
+[[Creating Custom itemgroups]]  
 
 ### Advanced  
 [[Creating Custom packets]]  
