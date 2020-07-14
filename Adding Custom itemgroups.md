@@ -1,4 +1,4 @@
-Fabric api provides a way of having more than 10 itemgroups. It does this by creating pages. Each page cab have 9 itemgroups.
+Fabric api provides a way of having more than 10 itemgroups. It does this by creating pages. Each page can have 9 itemgroups.
 ![itemgroups](https://cdn.discordapp.com/attachments/679805507346759687/731729041198940261/unknown.png)
 
 ### Creating a custom ItemGroup
