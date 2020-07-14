@@ -1,4 +1,4 @@
-Registering a fuel is very simple. To make your item or block act as a fuel, add the following code to your `ModInitializer` class.
+Registering a fuel is simple. Add the following code to your `ModInitializer` class to make your item behave like fuel.
 ```java
 [...]
 FuelRegistry.INSTANCE.register(MyMod.MY_ITEM, 200);
