@@ -26,9 +26,9 @@ java.lang.RuntimeException: Cannot load class net.minecraft.client.MinecraftClie
 
 There are 2 types of Minecraft jars. The _server_ jar, which is run by the server that hosts a multiplayer game. And there is the _client_ jar, which is run by every player who joins the server. Some classes, such as the `MinecraftClient`, only exist in the client jar. And for good reason - the server can't play particles! It doesn't even have a screen to display anything on.
 
-`onBlockedRemoved` gets called by the server, which cannot do the client-only operations that `MinecraftClient` provides
+`onBreaking` gets called by the server, which cannot do the client-only operations that `MinecraftClient` provides
 
-* in this case, playing particles. Since `onBlockRemoved` gets called by the server **only**,
+* in this case, playing particles. Since `onBreaking` gets called by the server **only**,
 
   we will need to somehow tell the clients they need to play the particles.
 
