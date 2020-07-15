@@ -1,5 +1,6 @@
 ## Pages
 [[Home]]
+
 ### Events
 [[Using events]]  
 
