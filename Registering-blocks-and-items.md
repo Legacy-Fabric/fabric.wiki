@@ -6,6 +6,7 @@ public class MyBlock extends Block {
        super(material);
    }
 }
+```
 
 Unlike modern versions, 1.8.9 has a `register` method in the `Block` and `Item` class. All blocks and items would be registered in their respective classes. Utility classes like `Blocks` and `Items` fetch the items from their hardcoded numeric ids. Unfortunately, the `register` methods are private. There's a simple workaround to this: using an invoker mixin.
 
